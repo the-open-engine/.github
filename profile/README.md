@@ -6,7 +6,7 @@ We build open-source tools for coding agents, because AI should be free.
 
 ## Projects
 
-**[zeroshot](https://github.com/the-open-engine/zeroshot)** is a multi-agent orchestration engine that keeps coding agents from grading their own work. You define the graph, from implementation through independent review, testing and repair, and the engine enforces it. MIT licensed, runs locally or on zeroshot Platform.
+**[zeroshot](https://github.com/the-open-engine/zeroshot)** is a factory for software factories. You define the graph, from implementation through independent review, testing and repair, and the engine enforces it. MIT licensed, runs locally or on zeroshot Platform.
 
 [zeroshot.sh](https://zeroshot.sh/?utm_source=github&utm_medium=org-profile&utm_campaign=org) · [Docs](https://zeroshot.sh/docs/)
 
